@@ -1,0 +1,157 @@
+<h2><a href="http://dknife.github.io">강영민 홈페이지로 돌아가기</a></h2>
+
+###2015-1학기 동명대학교 게임공학과
+
+### 물리기반 모델링 수업
+
+수업의 목표: 물리 모델을 이용한 사실적 동작 생성 기법에 대해 이해한다.
+
+[Windows 사용시 필요한 freeglut 다운로드 사이트](http://www.transmissionzero.co.uk/software/freeglut-devel/)
+
+[glut 다운받기](http://210.110.195.101/attachments/download/150/glut.zip)
+
+
+[[성적확인|2016_PBM_Scores]]
+
+### 강의 노트
+
+[강의 0 - 물리기반 모델링의 소개] (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP01_basics.pdf)
+
+[강의 1,2 - 물리의 기초와 시간 - Chapter 1]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP02_MassForceTime.pdf)
+
+[강의 3 - 운동학의 개념 - Chapter 2]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP03_Kinematics.pdf)
+
+[강의 4,5 - 힘과 운동 - Chapter 7 and Chapter 3]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_DynamicsSimulation.pdf)
+
+"강의 6 - 중간고사"
+
+[강의 7,8 - 2차원 강체 시뮬레이터 - Chapter 9](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP05_RigidBody2D.pdf)
+
+[1부 전체 - 국문 강의 노트]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP_Part1_Korean.pdf)
+
+[강의 9 - 충돌 관련 기초 - Chapter 5]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP06_CollisionResponseKorean.pdf)
+
+[강의 A - 스프링 댐퍼 모델 - Chapter 13](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP07_SpringDamperKorean.pdf)
+
+[강의 B - 비탄성 충돌 반응 (+ 인력실험) - Chapter 5]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP08_InelasticCollision.pdf)
+
+[강의 C - 당구게임]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP09_BilliardGame.pdf)
+
+"강의 D - 기말고사"
+
+------------------
+
+###실습코드
+
+#### 실습 1
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png width=100>
+
+[[실습 1-1 스톱워치를 이용한 시계 구현 |PBM2015실습1-1]] 
+
+#### 실습 2-A
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/raw/master/images/ExCode_2_1_Particle.PNG width=100>
+
+[[실습 2-1 개선된 스톱워치와 운동학 기반 입자 시뮬레이션 (기본코드)|PBM2015실습2-1]] 
+
+[[실습 2-2 운동학 기반 입자 시뮬레이션 (동작)|PBM2015실습2-2]] 
+
+#### 실습 2-B
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode2_3_KineExplosion.PNG width=100>
+
+[[실습 2-3 입자 폭발 시뮬레이션의 Kinematics 기반 구현|PBM2015실습2-3]] 
+
+#### 실습 3
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode3_1_dynamics.PNG width=100>
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode3_2_dynamicsWithWind.PNG width=100>
+
+[[실습 3-1 Dynamics를 이용한 입자 폭발 시뮬레이션|PBM2015실습3-1]] 
+
+[[실습 3-2 바람을 추가한 시뮬레이션|PBM2015실습3-2]] 
+
+#### 실습 4
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_3_1_Buoyancy.PNG width=100>
+
+[[실습 4-1 물과 두 종류의 공|PBM2015실습4-1]] 
+
+-------------------------
+
+#### 실습 5
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_4_1_2DRigid.PNG width=100>
+
+[[실습 5-1 2차원 강체 시뮬레이션|PBM2015실습5-1]]
+
+#### 실습 6
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
+
+[[실습 6-1 충돌처리 기본 코드|PBM2015실습6-1]]
+
+[[실습 6-2 충돌처리 코드|PBM2015실습6-2]]
+
+#### 실습 7
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/Springs.PNG width=100>
+
+[[실습 7-1 스프링 힘만 사용한 모델|PBM2015실습7-1]]
+
+[[실습 7-2 스프링 힘과 댐퍼를 적용한 모델|PBM2015실습7-2]]
+
+#### 실습 8
+
+[[실습 8-1 비탄성 충돌|PBM2015실습8-1]]
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/attraction.PNG width=100>
+
+[[실습 8-2 만유인력 실험|PBM2015실습8-2]]
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/prey.PNG width=100>
+
+[[실습 8-3 먹이를 쫓는 파리떼|PBM2015실습8-3]]
+
+#### 실습 9
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/billiards.PNG width=100>
+
+[[실습 9-1 당구 |PBM2015실습9-1]]
+
+
+--------------------
+
+#### 숙제 1
+
+실습 2-2를 개선하여 폭죽처럼 터지는 파티클 효과를 구현하라. (코드 제출)
+
+#### 숙제 2
+
+실습 3-2를 개선하여 사방에 벽을 두어 입자들을 가두고, 키보드 입력에 따라 바람의 방향을 바꾸어 보라. (구현 결과 시연)
+
+#### 숙제 3
+
+실습 5-1의 Hovercraft.h / Hovercraft.cpp의 소스 코드의 의미와 동작 내용에 대해 설명하는 코멘트를 달아 오라.
+
+#### 숙제 4
+
+실습 6-2의 충돌처리를 개선하여 3차원 용기에 다수의 입자가 쌓이는 시뮬레이션을 해 오라. (소스, 결과 출력)
+
+#### 숙제 5
+
+스프링을 연결하여 천과 같은 느낌의 물체를 만들어 보라.
+
+#### 기말과제
+
+당구 프로그램을 작성하라.
+
+ 
