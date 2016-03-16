@@ -57,7 +57,8 @@ DLL --> C:\Windows\SysWOW64
 
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png width=100>
 
-[[실습 1-1 스톱워치를 이용한 시계 구현 |PBM2015실습1-1]] 
+[[실습 1-0 OpenGL 테스트 |PBM2015실습1-1]] 
+[[실습 1-1 스톱워치를 이용한 시계 구현]](https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex01_Timer/Ex01_Timer)
 
 #### 실습 2-A
 
