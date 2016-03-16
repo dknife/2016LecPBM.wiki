@@ -10,7 +10,7 @@
 
 headers --> C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include\gl
 
-Libraries --> C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Lib\x64
+Libraries --> C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Lib
 
 DLL --> C:\Windows\SysWOW64
 
