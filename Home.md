@@ -9,7 +9,10 @@
 [Windows 사용시 필요한 freeglut 다운로드 사이트](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_32.zip)
 
 headers --> C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include\gl
+
 Libraries --> C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Lib\x64
+
+DLL --> C:\Windows\SysWOW64
 
 [[성적확인|2016_PBM_Scores]]
 
