@@ -75,7 +75,7 @@ DLL --> C:\Windows\SysWOW64
 
 [[실습 2-1 개선된 스톱워치와 운동학 기반 입자 시뮬레이션 (기본코드)|PBM2015실습2-1]] 
 
-[[실습 2-2 운동학 기반 입자 시뮬레이션 (동작)|PBM2015실습2-2]] 
+[실습 2-2 운동학 기반 입자 시뮬레이션 (동작)] (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex02_KinematicSimulator02/Ex02_KinematicSimulator01)
 
 #### 실습 2-B
 
