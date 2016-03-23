@@ -63,7 +63,7 @@ DLL --> C:\Windows\SysWOW64
 
 #### 실습 2-A
 
-<img src=https://github.com/dknife/201501Lec_GamePhysics/raw/master/images/ExCode_2_1_Particle.PNG width=100>
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/Ex02ParticleKinematics01.PNG width=100>
 
 [[실습 2-1 개선된 스톱워치와 운동학 기반 입자 시뮬레이션 (기본코드)|PBM2015실습2-1]] 
 
