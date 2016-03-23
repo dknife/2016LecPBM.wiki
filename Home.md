@@ -24,7 +24,7 @@ DLL --> C:\Windows\SysWOW64
 (https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKOR02ForceAndTime.pdf)
 
 [강의 3 - 운동학의 개념 - Chapter 2]
-(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP03_Kinematics.pdf)
+(https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKOR03Kinematics.pdf)
 
 [강의 4,5 - 힘과 운동 - Chapter 7 and Chapter 3]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_DynamicsSimulation.pdf)
