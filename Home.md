@@ -81,7 +81,8 @@ DLL --> C:\Windows\SysWOW64
 
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode2_3_KineExplosion.PNG width=100>
 
-[[실습 2-3 입자 폭발 시뮬레이션의 Kinematics 기반 구현|PBM2015실습2-3]] 
+[실습 2-3 입자 폭발 시뮬레이션의 Kinematics 기반 구현] 
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex02_KinematicSimulator03/Ex02_KinematicSimulator01)
 
 #### 실습 3
 
