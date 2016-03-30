@@ -86,7 +86,7 @@ DLL --> C:\Windows\SysWOW64
 
 #### 실습 3
 
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode3_1_dynamics.PNG width=100>
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/Ex03ParticleDynamics01.PNG width=100>
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode3_2_dynamicsWithWind.PNG width=100>
 
 [실습 3-1 Dynamics를 이용한 입자 폭발 시뮬레이션] 
