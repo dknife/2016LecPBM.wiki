@@ -92,7 +92,8 @@ DLL --> C:\Windows\SysWOW64
 [실습 3-1 Dynamics를 이용한 입자 폭발 시뮬레이션] 
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex03_DynamicsSimulator01/Ex03_DynamicsSimulator01)
 
-[[실습 3-2 바람을 추가한 시뮬레이션|PBM2015실습3-2]] 
+[실습 3-2 바람을 추가한 시뮬레이션]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex03_DynamicsSimulator02/Ex03_DynamicsSimulator01)
 
 #### 실습 4
 
