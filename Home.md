@@ -26,8 +26,11 @@ DLL --> C:\Windows\SysWOW64
 [강의 3 - 운동학의 개념 - Chapter 2]
 (https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKOR03Kinematics.pdf)
 
-[강의 4,5 - 힘과 운동 - Chapter 7 and Chapter 3]
+[강의 4 - 힘과 운동 - Chapter 7 and Chapter 3]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_DynamicsSimulation.pdf)
+
+[강의 5 - 다양한 힘 - Chapter 7 and Chapter 3]
+(https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKor04Dynamics.pdf)
 
 "강의 6 - 중간고사"
 
