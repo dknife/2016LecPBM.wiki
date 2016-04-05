@@ -27,10 +27,10 @@ DLL --> C:\Windows\SysWOW64
 (https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKOR03Kinematics.pdf)
 
 [강의 4 - 힘과 운동 - Chapter 7 and Chapter 3]
-(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_DynamicsSimulation.pdf)
+(https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKor04Dynamics.pdf)
 
 [강의 5 - 다양한 힘 - Chapter 7 and Chapter 3]
-(https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKor04Dynamics.pdf)
+(https://github.com/dknife/2016LecPBM/blob/master/LectureNotes/LecKOR05Buoyance.pdf)
 
 "강의 6 - 중간고사"
 
