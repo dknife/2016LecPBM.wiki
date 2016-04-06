@@ -102,8 +102,8 @@ DLL --> C:\Windows\SysWOW64
 
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_3_1_Buoyancy.PNG width=100>
 
-[[실습 4-1 물과 두 종류의 공|PBM2015실습4-1]] 
-
+[실습 4-1 물과 공]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex04_Buoyance/Ex04_Buoyance)
 -------------------------
 
 #### 실습 5
