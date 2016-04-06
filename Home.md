@@ -104,7 +104,7 @@ DLL --> C:\Windows\SysWOW64
 
 #### 실습 4
 
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_3_1_Buoyancy.PNG width=100>
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/buoyancy.PNG width=100>
 
 [실습 4-1 물과 공]
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex04_Buoyance/Ex04_Buoyance)
