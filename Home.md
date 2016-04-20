@@ -37,7 +37,7 @@ DLL --> C:\Windows\SysWOW64
 [강의 7,8 - 2차원 강체 시뮬레이터 - Chapter 9](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP05_RigidBody2D.pdf)
 
 [1부 전체 - 국문 강의 노트]
-(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP_Part1_Korean.pdf)
+(https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/LecKOR062DRigid.pdf)
 
 [강의 9 - 충돌 관련 기초 - Chapter 5]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP06_CollisionResponseKorean.pdf)
