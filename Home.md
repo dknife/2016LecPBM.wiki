@@ -121,8 +121,8 @@ DLL --> C:\Windows\SysWOW64
 [실습 5-1 2차원 강체 시뮬레이션 - 호버크래프트 시작]
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex05_HoverCraft/Ex05_HoverCraft)
 
-[실습 5-1 2차원 강체 시뮬레이션 - 호버크래프트 제어에 따른 동작 시뮬레이션 완성]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex05_HoverCraft/Ex05_HoverCraft)
+[실습 5-2 2차원 강체 시뮬레이션 - 호버크래프트 제어에 따른 동작 시뮬레이션 완성]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex05_HoverCraftFinished/Ex05_HoverCraft)
 
 #### 실습 6
 
