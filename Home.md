@@ -128,7 +128,8 @@ DLL --> C:\Windows\SysWOW64
 
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
 
-[[실습 6-1 충돌처리 기본 코드|PBM2015실습6-1]]
+[실습 6-1 충돌처리 기본 코드]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_01CollisionStart/Ex06_01CollisionStart)
 
 [[실습 6-2 충돌처리 코드|PBM2015실습6-2]]
 
