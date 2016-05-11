@@ -73,13 +73,58 @@ DLL --> C:\Windows\SysWOW64
 
 ###실습코드
 
-#### 실습 1
+#### 실습 7
 
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png width=100>
+[실습 7-1 울타리에 충돌하는 공]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_02CollisionOnBoundary/Ex06_01CollisionStart)
 
-[[실습 1-0 OpenGL 테스트 |PBM2015실습1-1]] 
+[실습 7-2 울타리 충돌과 입자 상호간의 충돌]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_02CollisionMultiparticles/Ex06_01CollisionStart)
 
-실습 1-1 스톱워치를 이용한 시계 구현(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex01_Timer/Ex01_Timer)
+
+#### 실습 6
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
+
+[실습 6-1 충돌처리 기본 코드]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_01CollisionStart/Ex06_01CollisionStart)
+
+[실습 6-2 정면충돌 처리]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_01CollisionHeadonClash/Ex06_01CollisionStart)
+
+
+#### 실습 5
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_4_1_2DRigid.PNG width=100>
+
+[실습 5-1 2차원 강체 시뮬레이션 - 호버크래프트 시작]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex05_HoverCraft/Ex05_HoverCraft)
+
+[실습 5-2 2차원 강체 시뮬레이션 - 호버크래프트 제어에 따른 동작 시뮬레이션 완성]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex05_HoverCraftFinished/Ex05_HoverCraft)
+
+
+
+#### 실습 4
+
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/buoyancy.PNG width=100>
+
+[실습 4-1 물과 공]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex04_Buoyance/Ex04_Buoyance)
+
+[실습 4-2 잠긴 정도를 고려하고, 속도의 제곱에 비례하는 항력]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex04_Buoyance2/Ex04_Buoyance)
+
+#### 실습 3
+
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/Ex03ParticleDynamics01.PNG width=100>
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/Ex03ParticleDynamics02.PNG width=100>
+
+[실습 3-1 Dynamics를 이용한 입자 폭발 시뮬레이션] 
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex03_DynamicsSimulator01/Ex03_DynamicsSimulator01)
+
+[실습 3-2 바람을 추가한 시뮬레이션]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex03_DynamicsSimulator02/Ex03_DynamicsSimulator01)
 
 #### 실습 2-A
 
@@ -96,53 +141,19 @@ DLL --> C:\Windows\SysWOW64
 [실습 2-3 입자 폭발 시뮬레이션의 Kinematics 기반 구현] 
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex02_KinematicSimulator03/Ex02_KinematicSimulator01)
 
-#### 실습 3
 
-<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/Ex03ParticleDynamics01.PNG width=100>
-<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/Ex03ParticleDynamics02.PNG width=100>
+#### 실습 1
 
-[실습 3-1 Dynamics를 이용한 입자 폭발 시뮬레이션] 
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex03_DynamicsSimulator01/Ex03_DynamicsSimulator01)
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png width=100>
 
-[실습 3-2 바람을 추가한 시뮬레이션]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex03_DynamicsSimulator02/Ex03_DynamicsSimulator01)
+[[실습 1-0 OpenGL 테스트 |PBM2015실습1-1]] 
 
-#### 실습 4
+실습 1-1 스톱워치를 이용한 시계 구현(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex01_Timer/Ex01_Timer)
 
-<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/buoyancy.PNG width=100>
 
-[실습 4-1 물과 공]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex04_Buoyance/Ex04_Buoyance)
 
-[실습 4-2 잠긴 정도를 고려하고, 속도의 제곱에 비례하는 항력]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex04_Buoyance2/Ex04_Buoyance)
 
 -------------------------
-
-#### 실습 5
-
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_4_1_2DRigid.PNG width=100>
-
-[실습 5-1 2차원 강체 시뮬레이션 - 호버크래프트 시작]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex05_HoverCraft/Ex05_HoverCraft)
-
-[실습 5-2 2차원 강체 시뮬레이션 - 호버크래프트 제어에 따른 동작 시뮬레이션 완성]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex05_HoverCraftFinished/Ex05_HoverCraft)
-
-#### 실습 6
-
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
-
-[실습 6-1 충돌처리 기본 코드]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_01CollisionStart/Ex06_01CollisionStart)
-
-[실습 6-2 정면충돌 처리]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_01CollisionHeadonClash/Ex06_01CollisionStart)
-
-#### 실습 7
-
-[실습 7-1 울타리에 충돌하는 공]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_02CollisionOnBoundary/Ex06_01CollisionStart)
 
 #### 실습 7
 
