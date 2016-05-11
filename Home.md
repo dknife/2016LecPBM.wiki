@@ -75,7 +75,7 @@ DLL --> C:\Windows\SysWOW64
 
 #### 실습 7
 
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/boundaryCollision.PNG width=100>
 
 [실습 7-1 울타리에 충돌하는 공]
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_02CollisionOnBoundary/Ex06_01CollisionStart)
