@@ -141,6 +141,11 @@ DLL --> C:\Windows\SysWOW64
 
 #### 실습 7
 
+[실습 7-1 울타리에 충돌하는 공]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_02CollisionOnBoundary/Ex06_01CollisionStart)
+
+#### 실습 7
+
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/Springs.PNG width=100>
 
 [[실습 7-1 스프링 힘만 사용한 모델|PBM2015실습7-1]]
