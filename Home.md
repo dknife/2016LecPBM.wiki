@@ -78,6 +78,7 @@ DLL --> C:\Windows\SysWOW64
 <img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/boundaryCollision.PNG width=100>
 
 [실습 8-1 충격량을 이용한 충돌처리 - 1]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_04CollisionWithImpulse/Ex06_01CollisionStart)
 
 #### 실습 7
 
