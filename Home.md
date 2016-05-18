@@ -84,6 +84,9 @@ DLL --> C:\Windows\SysWOW64
 [실습 8-2 충격량을 이용한 충돌처리 - 3D]
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_04CollisionWithImpulse2/Ex06_01CollisionStart)
 
+[실습 8-3 입자 상호간의 인력 작용]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_04CollisionWithImpulse2/Ex06_01CollisionStart)
+
 #### 실습 7
 
 <img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/boundaryCollision.PNG width=100>
