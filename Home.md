@@ -85,7 +85,7 @@ DLL --> C:\Windows\SysWOW64
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_04CollisionWithImpulse2/Ex06_01CollisionStart)
 
 [실습 8-3 입자 상호간의 인력 작용]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_04CollisionWithImpulse2/Ex06_01CollisionStart)
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex08_01Attraction/Ex06_01CollisionStart)
 
 #### 실습 7
 
