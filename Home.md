@@ -77,6 +77,11 @@ DLL --> C:\Windows\SysWOW64
 
 ###실습코드
 
+#### 실습 9 
+
+[실습 9-1 스프링 간단 예제]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex06_04CollisionWithImpulse/Ex06_01CollisionStart)
+
 #### 실습 8
 
 <img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/boundaryCollision.PNG width=100>
