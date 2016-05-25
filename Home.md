@@ -16,6 +16,14 @@ DLL --> C:\Windows\SysWOW64
 
 [[성적확인|2016_PBM_Scores]]
 
+```
+rem premake4 --with-pe  vs2010
+premake4  vs2010
+
+mkdir vs2010\cache
+pause
+```
+
 ### 강의 노트
 
 [강의 0 - 물리기반 모델링의 소개] (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP01_basics.pdf)
