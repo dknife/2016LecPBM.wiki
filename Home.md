@@ -16,6 +16,7 @@ DLL --> C:\Windows\SysWOW64
 
 [[성적확인|2016_PBM_Scores]]
 
+vs2010.bat
 ```
 rem premake4 --with-pe  vs2010
 premake4  vs2010
