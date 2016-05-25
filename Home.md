@@ -83,7 +83,7 @@ DLL --> C:\Windows\SysWOW64
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex09_01SpringSimple/Ex06_01CollisionStart)
 
 [실습 9-2 스프링 네트워크 클래스 구현]
-(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex09_01SpringSimple/Ex06_01CollisionStart)
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex09_01SpringMultispring/Ex06_01CollisionStart)
 
 #### 실습 8
 
