@@ -27,6 +27,9 @@ pause
 
 ### 강의 노트
 
+* [보조 강의 Bullet 엔지 사용하기]
+(https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/Bullet3Tutorial00.pdf)
+
 [강의 0 - 물리기반 모델링의 소개] (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP01_basics.pdf)
 
 [강의 1,2 - 물리의 기초와 시간 - Chapter 1]
