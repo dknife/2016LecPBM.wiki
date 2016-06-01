@@ -97,6 +97,12 @@ pause
 [실습 10-1 스프링으로 그물 만들기]
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex09_01SpringCloth/Ex06_01CollisionStart)
 
+[실습 10-2 댐퍼 모델을 추가하기]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex10_02SpringDamperCloth/Ex06_01CollisionStart)
+
+[실습 10-2 입자마다 법선 벡터 구하여 바람에 의한 양력,항력 주기]
+(https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex10_02SpringDamperCloth/Ex06_01CollisionStart)
+
 #### 실습 9 
 
 [실습 9-1 스프링 간단 예제]
