@@ -101,6 +101,7 @@ pause
 #### 실습 10
 
 <img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/ClothNoDamp.PNG width=100>
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/ClothWDamp.PNG width=100>
 
 [실습 10-1 스프링으로 그물 만들기]
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex09_01SpringCloth/Ex06_01CollisionStart)
