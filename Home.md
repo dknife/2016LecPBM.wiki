@@ -104,6 +104,8 @@ pause
 
 #### 실습 12
 
+<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/bulletAndGL.PNG width=100>
+
 [실습 12-1 Bullet 엔진과 GL 연결]
 (https://github.com/dknife/2016LecPBM/tree/master/LectureNotes/BulletAndGL)
 
