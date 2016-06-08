@@ -102,6 +102,11 @@ pause
 
 ###실습코드
 
+#### 실습 12
+
+[실습 12-1 Bullet 엔진과 GL 연결]
+((https://github.com/dknife/2016LecPBM/tree/master/LectureNotes/BulletAndGL)
+
 #### 실습 11
 
 [실습 11-1 Bullet 엔진 간단 이용] 
