@@ -33,10 +33,10 @@ pause
 * [보조 강의 Bullet 엔진 사용하기 2 - GL과 연결]
 (https://github.com/dknife/2016LecPBM/raw/master/LectureNotes/Bullet3Tutorial01.pdf)
 
-[소스코드 1 - 구]
+* * [소스코드 1 - 구]
 (https://github.com/dknife/2016LecPBM/tree/master/LectureNotes/BulletAndGL)
 
-[소스코드 2 - 박스 추가] 
+* * [소스코드 2 - 박스 추가] 
 (https://github.com/dknife/2016LecPBM/tree/master/ExCode/Ex11_01_BulletAndGL)
 
 [강의 0 - 물리기반 모델링의 소개] (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP01_basics.pdf)
