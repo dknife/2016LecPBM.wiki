@@ -233,59 +233,8 @@ pause
 
 
 
--------------------------
-
-#### 실습 7
-
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/Springs.PNG width=100>
-
-[[실습 7-1 스프링 힘만 사용한 모델|PBM2015실습7-1]]
-
-[[실습 7-2 스프링 힘과 댐퍼를 적용한 모델|PBM2015실습7-2]]
-
-#### 실습 8
-
-[[실습 8-1 비탄성 충돌|PBM2015실습8-1]]
-
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/attraction.PNG width=100>
-
-[[실습 8-2 만유인력 실험|PBM2015실습8-2]]
-
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/prey.PNG width=100>
-
-[[실습 8-3 먹이를 쫓는 파리떼|PBM2015실습8-3]]
-
-#### 실습 9
-
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/billiards.PNG width=100>
-
-[[실습 9-1 당구 |PBM2015실습9-1]]
-
 
 --------------------
 
-#### 숙제 1
-
-실습 2-2를 개선하여 폭죽처럼 터지는 파티클 효과를 구현하라. (코드 제출)
-
-#### 숙제 2
-
-실습 3-2를 개선하여 사방에 벽을 두어 입자들을 가두고, 키보드 입력에 따라 바람의 방향을 바꾸어 보라. (구현 결과 시연)
-
-#### 숙제 3
-
-실습 5-1의 Hovercraft.h / Hovercraft.cpp의 소스 코드의 의미와 동작 내용에 대해 설명하는 코멘트를 달아 오라.
-
-#### 숙제 4
-
-실습 6-2의 충돌처리를 개선하여 3차원 용기에 다수의 입자가 쌓이는 시뮬레이션을 해 오라. (소스, 결과 출력)
-
-#### 숙제 5
-
-스프링을 연결하여 천과 같은 느낌의 물체를 만들어 보라.
-
-#### 기말과제
-
-당구 프로그램을 작성하라.
 
  
